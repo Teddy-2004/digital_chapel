@@ -1,0 +1,60 @@
+name: digital_chapel
+description: A Christian Lyrics app with liturgical aesthetic and meditative design.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Audio playback
+  just_audio: ^0.9.36
+  
+  # File picker for linking local audio
+  file_picker: ^6.1.1
+  
+  # Persistent storage for audio paths
+  shared_preferences: ^2.2.2
+  
+  # State management
+  provider: ^6.1.1
+  
+  # HTTP requests for Google Sheets API
+  http: ^1.1.0
+  
+  # Alternative: Hive for local storage (if you prefer)
+  # hive: ^2.2.3
+  # hive_flutter: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Custom fonts for liturgical aesthetic
+  fonts:
+    - family: Playfair Display
+      fonts:
+        - asset: fonts/PlayfairDisplay-Regular.ttf
+        - asset: fonts/PlayfairDisplay-Medium.ttf
+          weight: 500
+        - asset: fonts/PlayfairDisplay-SemiBold.ttf
+          weight: 600
+        - asset: fonts/PlayfairDisplay-Bold.ttf
+          weight: 700
+    
+    - family: Lora
+      fonts:
+        - asset: fonts/Lora-Regular.ttf
+        - asset: fonts/Lora-Medium.ttf
+          weight: 500
+        - asset: fonts/Lora-SemiBold.ttf
+          weight: 600
+        - asset: fonts/Lora-Italic.ttf
+          style: italic
